@@ -1,0 +1,14 @@
+# palavras obrigatórias do enunciado (tema 3)
+# formato: palavra;resultado;tipo
+42;aceita;inteiro
+-0.5;aceita;decimal
++3.14;aceita;decimal
+6.02e23;aceita;com expoente
+1E-9;aceita;com expoente
+007;rejeita;-
+3.;rejeita;-
+.5;rejeita;-
+1e;rejeita;-
+--1;rejeita;-
+1.2.3;rejeita;-
+0;aceita;inteiro
