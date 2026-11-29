@@ -1,20 +1,29 @@
 # Literais Numéricos (AFD)
 
-Reconhecedor de literais numéricos implementado como um autômato finito
-determinístico. Para cada número, mostra se foi aceito ou rejeitado, o tipo
-(inteiro, decimal ou expoente) e o caminho de estados percorrido.
+Trabalho da disciplina de Linguagens Formais e Autômatos - Tema 3.  
+Professor: Leonardo Angelo
+
+**Grupo:**
+- Gabriel Monteiro Gomes
+- Kauê Torres Pereira de Abrantes Gadelha
+- Vinícius Ruan Silva Siqueira
+
+Implementação de um Autômato Finito Determinístico (AFD) em Python para reconhecer literais numéricos (inteiros, decimais e notação científica). O programa lê um arquivo de entrada e exibe para cada linha se a palavra foi aceita ou rejeitada, a classificação e os estados percorridos.
 
 ## Requisitos
+- Python 3.9+ (sem bibliotecas externas)
 
-Python 3.9 ou mais recente. Não há dependências externas.
+## Como executar
+Python é interpretado, então não há etapa de compilação.
 
-## Como compilar e rodar
+Na raiz do projeto, rode:
 
-Python é interpretado, então não há etapa de compilação. A partir da pasta
-raiz do projeto:
-
-```
+```bash
 python src/main.py testes/palavras.txt
 ```
 
-Para rodar outro arquivo, troque o caminho. O arquivo deve ter um número por linha.
+## Como rodar os testes
+
+```bash
+python testes/rodar_testes.py
+```

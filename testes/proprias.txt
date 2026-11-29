@@ -1,0 +1,32 @@
+# casos de teste do grupo
+# formato: palavra;resultado;tipo;obs (a obs eh ignorada pelo script)
+# linha comecando com ; = palavra vazia
+
+# aceitas
+5;aceita;inteiro;um digito
+-0;aceita;inteiro;zero negativo
++7;aceita;inteiro;sinal positivo
+100;aceita;inteiro;zeros a direita
+9876543210;aceita;inteiro;numero grande
+0.0;aceita;decimal;decimal zero
+0.007;aceita;decimal;zeros apos o ponto
+-12.50;aceita;decimal;zero no final
+0e0;aceita;com expoente;expoente simples
+1e+5;aceita;com expoente;expoente com +
+-2.5E-3;aceita;com expoente;sinal + decimal + expoente negativo
+3e007;aceita;com expoente;zero a esquerda no expoente
+
+# rejeitadas
+;rejeita;-;palavra vazia
++;rejeita;-;so sinal
+00;rejeita;-;zero a esquerda
+-01;rejeita;-;sinal com zero a esquerda
+-.5;rejeita;-;sem parte inteira
+1e+;rejeita;-;expoente incompleto
+1e5.0;rejeita;-;decimal no expoente
+1.5e2e3;rejeita;-;dois expoentes
++-1;rejeita;-;sinais duplicados
+e5;rejeita;-;comeca com e
+1,5;rejeita;-;virgula invalida
+0x1F;rejeita;-;hexa
+
